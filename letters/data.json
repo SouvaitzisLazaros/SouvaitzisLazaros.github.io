@@ -255,6 +255,81 @@
         "by": "On request (application due Dec 4, 2026)",
         "url": "https://aas.org/jobregister/ad/04a9cefc"
       }
+    },
+    {
+      "id": "e26",
+      "position": "Postdoctoral positions in gravitational-wave physics (GWSky ERC Synergy Grant)",
+      "appSubmitted": false,
+      "lettersSubmitted": false,
+      "dueISO": "2026-12-31",
+      "dueText": "Dec 31, 2026 · 23:59 (time zone not stated)",
+      "institution": "SISSA (Scuola Internazionale Superiore di Studi Avanzati), Physics Area, Trieste, Italy",
+      "callLink": "https://hyperspace.uni-frankfurt.de/2026/11/23/postdoctoral-positions-in-gravitational-wave-physics-at-sissa-trieste-italy/",
+      "letter": {
+        "recipient": "Not stated in the ad",
+        "institute": "SISSA, Physics Area",
+        "address": "SISSA, via Bonomea, 265, 34136 Trieste, Italy",
+        "to": "3 letters; letter writers are contacted by Academic Jobs Online and submit the letter there",
+        "by": "Dec 31, 2026 (all material, including letters)",
+        "ajo": "https://academicjobsonline.org/ajo/jobs/33511",
+        "url": "https://hyperspace.uni-frankfurt.de/2026/11/23/postdoctoral-positions-in-gravitational-wave-physics-at-sissa-trieste-italy/",
+        "note": "Contact: barausse@sissa.it"
+      }
+    },
+    {
+      "id": "e27",
+      "position": "Postdoctoral Fellowship 1 (CERCO-GEMME): Roads to mergers, formation channels of black hole binary mergers",
+      "appSubmitted": false,
+      "lettersSubmitted": false,
+      "dueISO": "2027-01-15",
+      "dueText": "Jan 15, 2027 · 15:00 Italian time",
+      "institution": "Gran Sasso Science Institute (GSSI), L'Aquila, Italy",
+      "callLink": "https://www.lisamission.org/open-call-for-three-postdoctoral-fellowships-at-gssi-within-the-projects-cerco-gemme-et-star-acme/",
+      "letter": {
+        "recipient": "Not stated in the ad",
+        "institute": "Gran Sasso Science Institute (GSSI)",
+        "address": "Not stated in the ad",
+        "to": "Up to 2 letters; referees upload them directly on the GSSI application portal",
+        "by": "Jan 15, 2027, 15:00 Italian time (no separate letter deadline stated)",
+        "url": "https://applications.gssi.it/postdoc/",
+        "note": "Position 1 of the 3-position open call; supervisor Prof. Manuel Arca Sedda (manuel.arcasedda@gssi.it)."
+      }
+    },
+    {
+      "id": "e28",
+      "position": "DIAS Research Fellowship in Theoretical Physics 2027",
+      "appSubmitted": false,
+      "lettersSubmitted": false,
+      "dueISO": "2027-01-10",
+      "dueText": "Jan 10, 2027 · 23:59 Irish time",
+      "institution": "Dublin Institute for Advanced Studies (DIAS), School of Theoretical Physics, Dublin, Ireland",
+      "callLink": "https://www.dias.ie/2026/12/15/dias-research-fellowship-in-theoretical-physics-2027/",
+      "letter": {
+        "recipient": "Not stated in the ad",
+        "institute": "School of Theoretical Physics, Dublin Institute for Advanced Studies (DIAS)",
+        "address": "Not stated in the ad",
+        "to": "3 letters; referees upload them on the DIAS online application system",
+        "by": "Jan 10, 2027 (before the closing date)",
+        "url": "https://www.dias.ie/positions/index.php?p=1797344126"
+      }
+    },
+    {
+      "id": "e29",
+      "position": "Postdoc Position: Massive Binary Stellar Evolution and Gravitational-Wave Source Populations",
+      "appSubmitted": false,
+      "lettersSubmitted": false,
+      "dueISO": "2027-01-24",
+      "dueText": "Jan 24, 2027 (time not stated)",
+      "institution": "Radboud University, Faculty of Science, Nijmegen, Netherlands",
+      "callLink": "https://www.ru.nl/en/working-at/job-opportunities/postdoc-position-massive-binary-stellar-evolution-and-gravitational-wave-source-populations",
+      "letter": {
+        "recipient": "Not stated for letters (the application is addressed to Dr Lieke van Son)",
+        "institute": "Radboud University, Faculty of Science",
+        "address": "Not stated in the ad",
+        "to": "No letters at application stage: the applicant lists names and contact details of 3 referees",
+        "by": "Application due Jan 24, 2027",
+        "url": "https://ru.varbi.com/en/apply/positionquick/998315/?where=0"
+      }
     }
   ]
 }
