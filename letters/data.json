@@ -168,8 +168,8 @@
     {
       "id": "e25",
       "position": "ERC-funded Postdoctoral Positions in GW Source Modelling (EMRIWaveforms, Wardell)",
-      "appSubmitted": false,
-      "lettersSubmitted": false,
+      "appSubmitted": true,
+      "lettersSubmitted": true,
       "dueISO": "2026-11-27",
       "dueText": "Nov 27, 2026 (open until filled)",
       "institution": "Relativity Group, University College Dublin (UCD)",
@@ -187,8 +187,8 @@
     {
       "id": "e22",
       "position": "Associate Research Scholar, Leinweber Forum for Theoretical Physics",
-      "appSubmitted": false,
-      "lettersSubmitted": false,
+      "appSubmitted": true,
+      "lettersSubmitted": true,
       "dueISO": "2026-11-30",
       "dueText": "Nov 30, 2026 (incl. letters)",
       "institution": "Princeton University",
@@ -206,8 +206,8 @@
     {
       "id": "e23",
       "position": "Postdoctoral Fellowship in Near-Horizon Black Hole Science (Chael group)",
-      "appSubmitted": false,
-      "lettersSubmitted": false,
+      "appSubmitted": true,
+      "lettersSubmitted": true,
       "dueISO": "2026-12-01",
       "dueText": "Dec 1, 2026 (later expressions may be considered)",
       "institution": "Niels Bohr International Academy (NBIA), Niels Bohr Institute, University of Copenhagen",
@@ -225,8 +225,8 @@
     {
       "id": "e14",
       "position": "Postdoctoral Associate in Computational Relativistic Astrophysics",
-      "appSubmitted": false,
-      "lettersSubmitted": false,
+      "appSubmitted": true,
+      "lettersSubmitted": true,
       "dueISO": "2026-12-04",
       "dueText": "Dec 4, 2026 (rolling after)",
       "institution": "MIT Kavli Institute for Astrophysics and Space Research",
@@ -239,21 +239,6 @@
         "by": "Dec 4, 2026 (rolling after)",
         "ajo": "https://academicjobsonline.org/ajo/jobs/32518",
         "url": "https://aas.org/jobregister/ad/cadcbcc5"
-      }
-    },
-    {
-      "id": "e21",
-      "position": "Postdoctoral Associate in Astrophysics (SMBH astrophysics, Blecha group)",
-      "appSubmitted": false,
-      "lettersSubmitted": false,
-      "dueISO": "2026-12-04",
-      "dueText": "Dec 4, 2026 (full consideration)",
-      "institution": "University of Florida, Department of Physics",
-      "callLink": "https://aas.org/jobregister/ad/04a9cefc",
-      "letter": {
-        "to": "No letters yet: the applicant lists 3 referees (names and emails); letters are requested only from selected applicants",
-        "by": "On request (application due Dec 4, 2026)",
-        "url": "https://aas.org/jobregister/ad/04a9cefc"
       }
     },
     {
@@ -278,7 +263,7 @@
     },
     {
       "id": "e27",
-      "position": "Postdoctoral Fellowship 1 (CERCO-GEMME): Roads to mergers, formation channels of black hole binary mergers",
+      "position": "Postdoctoral Fellowship: Theoretical modelling of star cluster dynamics and compact binary formation routes",
       "appSubmitted": false,
       "lettersSubmitted": false,
       "dueISO": "2027-01-15",
@@ -289,10 +274,10 @@
         "recipient": "Not stated in the ad",
         "institute": "Gran Sasso Science Institute (GSSI)",
         "address": "Not stated in the ad",
-        "to": "Up to 2 letters; referees upload them directly on the GSSI application portal",
-        "by": "Jan 15, 2027, 15:00 Italian time (no separate letter deadline stated)",
+        "to": "Up to 2 letters (optional); referees upload them directly on the GSSI application portal",
+        "by": "Jan 22, 2027 (letters); application due Jan 15, 2027, 15:00 Italian time",
         "url": "https://applications.gssi.it/postdoc/",
-        "note": "Position 1 of the 3-position open call; supervisor Prof. Manuel Arca Sedda (manuel.arcasedda@gssi.it)."
+        "note": "Theoretical modelling of star cluster dynamics and compact binary formation routes; supervisor Prof. Manuel Arca Sedda (manuel.arcasedda@gssi.it). Letters are not mandatory but the Evaluation Committee may take them into account."
       }
     },
     {
@@ -326,9 +311,28 @@
         "recipient": "Not stated for letters (the application is addressed to Dr Lieke van Son)",
         "institute": "Radboud University, Faculty of Science",
         "address": "Not stated in the ad",
-        "to": "No letters at application stage: the applicant lists names and contact details of 3 referees",
+        "to": "No letters at application stage: the applicant lists names and contact details of 3 referees; referees are contacted only afterwards, so no action from the letter writers yet",
         "by": "Application due Jan 24, 2027",
         "url": "https://ru.varbi.com/en/apply/positionquick/998315/?where=0"
+      }
+    },
+    {
+      "id": "e30",
+      "position": "Postdoctoral Research Associate in numerical black hole and galaxy evolution (Dr Ricarda Beckmann, UKRI FLF)",
+      "appSubmitted": false,
+      "lettersSubmitted": false,
+      "dueISO": "2027-01-28",
+      "dueText": "Jan 28, 2027 · 23:59 UK time",
+      "institution": "University of Edinburgh, Institute for Astronomy, School of Physics and Astronomy (Kings Buildings)",
+      "callLink": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15357",
+      "letter": {
+        "recipient": "Not stated in the ad",
+        "institute": "University of Edinburgh, School of Physics and Astronomy",
+        "address": "Not stated in the ad",
+        "to": "No letters at application stage: the applicant lists names and contact details of 2 referees; referees are asked for references through the application system, so be ready to respond on request",
+        "by": "Application due Jan 28, 2027, 23:59 UK time",
+        "url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15357",
+        "note": "Supervisor Dr Ricarda Beckmann (ricarda.beckmann@roe.ac.uk); 2 years, reference code 15357. Interviews mid-February 2027."
       }
     }
   ]
