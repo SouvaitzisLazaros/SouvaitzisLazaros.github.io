@@ -334,6 +334,25 @@
         "url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15357",
         "note": "Supervisor Dr Ricarda Beckmann (ricarda.beckmann@roe.ac.uk); 2 years, reference code 15357. Interviews mid-February 2027."
       }
+    },
+    {
+      "id": "e31",
+      "position": "Research Associate/Assistant in Theoretical Black Hole Astrophysics (Fixed Term, up to 2 posts; Prof. Sera Markoff, BlackHolistic ERC Synergy)",
+      "appSubmitted": false,
+      "lettersSubmitted": false,
+      "dueISO": "2027-01-11",
+      "dueText": "Jan 11, 2027 · 23:59 GMT",
+      "institution": "University of Cambridge, Institute of Astronomy (and Kavli Institute for Cosmology, Cambridge)",
+      "callLink": "https://www.jobs.cam.ac.uk/job/58195/",
+      "letter": {
+        "recipient": "Not stated in the ad",
+        "institute": "University of Cambridge, Institute of Astronomy",
+        "address": "Not stated in the ad",
+        "to": "No letters at application stage: the applicant lists contact details of 3 referees on the online form; referees are asked for references by the interview date (provisionally week of Feb 8, 2027), so make sure they know they may be contacted by the Institute of Astronomy",
+        "by": "Application due Jan 11, 2027, 23:59 GMT; references requested by the interview date",
+        "url": "https://www.jobs.cam.ac.uk/job/58195/",
+        "note": "Reference LG52071; contact HR@ast.cam.ac.uk (application queries). Fixed term of 1 year, extendable by 2 more."
+      }
     }
   ]
 }
