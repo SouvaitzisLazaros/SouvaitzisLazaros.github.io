@@ -244,8 +244,8 @@
     {
       "id": "e26",
       "position": "Postdoctoral positions in gravitational-wave physics (GWSky ERC Synergy Grant)",
-      "appSubmitted": false,
-      "lettersSubmitted": false,
+      "appSubmitted": true,
+      "lettersSubmitted": true,
       "dueISO": "2026-12-31",
       "dueText": "Dec 31, 2026 · 23:59 (time zone not stated)",
       "institution": "SISSA (Scuola Internazionale Superiore di Studi Avanzati), Physics Area, Trieste, Italy",
